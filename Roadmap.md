@@ -1,4 +1,4 @@
-Our Roadmap for 0.1.0 is:
+Our Roadmap for 0.0.5 is:
 - [ ] Add ability to connect to server
 - [ ] Add basic snake movement
 
