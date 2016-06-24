@@ -1,0 +1,1 @@
+Have an idea you'd like me to implement? Simply [create an issue](https://github.com/RowanHarley/Slither-Server/issues/new?title=Idea+to+implement+into+Slither.io+Server!) with the idea and I'll tag it as an enhancement!
