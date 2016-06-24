@@ -10,4 +10,3 @@ Feature's we would like to add:
 - [ ] Multiple server support
 - [ ] Console Commands
 
-Have an idea you'd like me to implement? Simply create an issue with the idea and I'll tag it as an enhancement!
