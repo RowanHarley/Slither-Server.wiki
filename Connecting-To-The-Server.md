@@ -3,7 +3,7 @@
 It's as simple as 1,2,3!
 * ## Step 1:
 
- Start the server using `npm start`
+ Install and start the server using `npm install` then `npm start`
 
 * ## Step 2:
  
