@@ -3,7 +3,7 @@ Our Roadmap for 0.0.5 is:
 - [x] Add basic snake movement
 - [ ] Ability to save highscore's
 - [ ] Correct snake length
-- [ ] Check if snake is outside map
+- [x] Check if snake is outside map
 
 Feature's we would like to add:
 - [ ] Bots to play against
